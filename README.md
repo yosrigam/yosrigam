@@ -211,12 +211,9 @@ I've built marketplaces, SaaS platforms, ordering and POS systems, and practice-
 
 I enjoy turning an idea into a working product: backend, admin, web and mobile, all in one pair of hands. If you're building something and need someone who can ship the whole thing, get in touch.
 
-<!-- Add your links here, for example:
 <p>
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/gam-yosri-8a2266189/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" /></a>
 </p>
--->
 
 <!-- Footer -->
 <p align="center">
